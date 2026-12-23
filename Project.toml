@@ -15,7 +15,7 @@ JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
 JuMPExt = "JuMP"
 
 [compat]
-DoubleFloats = "1.4.0"
+DoubleFloats = "1.4.0 - 2"
 Dualization = "0.7.7"
 ForwardDiff = "1.4.6"
 GenericLinearAlgebra = "0.3.15 - 0.4"
